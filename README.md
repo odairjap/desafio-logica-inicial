@@ -10,4 +10,5 @@ index.js: Arquivo principal com os códigos dos desafios. Execute com Node.js pa
 
 ## Pré-requisitos
 
-Node.js instalado (versão 14 ou superior recomendada).
+Node.js instalado
+atualização de bilbiotecas
