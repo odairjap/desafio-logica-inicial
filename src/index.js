@@ -28,22 +28,22 @@
 
 
 let nameHero = "Astonishing Blaze";
-let xpHero = 5899;
+let xpHero = 5892;
 let levelHero = 'Ferro';
 
-if (xpHero < 1000) {
+if (xpHero <= 1000) {
     levelHero = "Ferro";
-} else if (xpHero < 2000) {
+} else if (xpHero >= 1001 && xpHero <= 2000) {
     levelHero = "Bronze";
-} else if (xpHero < 5000) {
+} else if (xpHero >= 2001 && xpHero <= 5000) {
     levelHero = "Prata";
-} else if (xpHero < 7000) {
+} else if (xpHero >= 5001 && xpHero <= 7000) {
     levelHero = "Ouro";
-} else if (xpHero < 8000) {
+} else if (xpHero >= 7001 && xpHero <= 9000) {
     levelHero = "Platina";
-} else if (xpHero < 9000) {
+} else if (xpHero >= 9001 && xpHero <= 10000) {
     levelHero = "Ascendente";
-} else if (xpHero < 10000) {
+} else if (xpHero >= 10001) {
     levelHero = "Imortal";
 } else {
     levelHero = "Radiante";
